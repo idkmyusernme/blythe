@@ -6,7 +6,7 @@ A Roblox Reanimation Hub Script.
 Paste this script into your Roblox executor to run the working version:
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/Coilis/ByteWare/refs/heads/main/bytex.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/idkmyusernme/blythe/refs/heads/main/blythe.lua"))()
 ```
 
 ### 👥 Credits
