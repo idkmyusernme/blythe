@@ -6,7 +6,8 @@ Blythe is an sleek modern sidebar reanimate gui has a lot of features
 3. easy for newbies
 4. better aligning
 5. and simple GUI
- Owner and workers
+
+Owner and workers
 owners xatioeonvirals and Krystal
 
 thanks for using our script
