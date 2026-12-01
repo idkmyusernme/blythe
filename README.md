@@ -1,21 +1,15 @@
 # Blythe Reanimation
 
-A Roblox Reanimation Hub Script.
+Blythe is an sleek modern sidebar reanimate gui has a lot of features
+1. better reanimate
+2. good scripts
+3. easy for newbies
+4. better aligning
+5. and simple gui
+                      # Owner and workers
+owners
+       xatioeonvirals
+      Krystal
 
-### 📜 Script Execution
-Paste this script into your Roblox executor to run the working version:
-
-```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/idkmyusernme/blythe/refs/heads/main/blythe.lua"))()
-```
-
-### 👥 Credits
-* **tniaf**  Original Creator (https://github.com/bytexlol/bytexreanimation) i hope he's well cuz he's inactive since year
-  * *Note: You can add him on Discord to tell him to fix Elio Basio and Trap Rifle.*
-* **uhhh the reanimator guy (xatioe)*  Helper
-
-### 🌐 Links
-
-[![Discord](https://shields.io)](https://discord.gg/8thB2GXCah) [![Roblox](https://shields.io)](https://www.roblox.com/users/9505680833/profile)
-
- oh and * **gg**
+thanks for using our script
+[![Reviewed on ScriptBlox](https://scriptblox.com/badge/Universal-Script-Blythe-237603)](https://scriptblox.com/script/Universal-Script-Blythe-237603)
